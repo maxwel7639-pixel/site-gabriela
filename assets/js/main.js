@@ -77,9 +77,22 @@
     });
   }
 
+  // ===== CTA por serviço (WhatsApp com mensagem especifica) =====
+  // Monta o link wa.me com a mensagem do servico codificada na URL.
+  function setupServiceCta() {
+    var phone = '5554996222971';
+    var links = document.querySelectorAll('.service-cta[data-service]');
+    Array.prototype.forEach.call(links, function (a) {
+      var service = a.getAttribute('data-service');
+      var message = 'Olá, Gabriela! Vim pelo site e gostaria de agendar ' + service + '. Pode me ajudar?';
+      a.href = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(message);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     setupReveal();
     setupTilt();
     setupFaq();
+    setupServiceCta();
   });
 })();
