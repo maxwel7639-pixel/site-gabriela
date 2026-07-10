@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriela de Quadros — Esteticista &amp; Designer de Sobrancelhas</title>
 <meta name="description" content="Esteticista e designer de sobrancelhas em Farroupilha e Caxias do Sul, RS. Atendimento no ateliê ou a domicílio.">
+<!-- Open Graph / preview ao compartilhar o link -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gabriela de Quadros | Esteticista e Designer de Sobrancelhas em Farroupilha/RS">
+<meta property="og:description" content="Cuidado que realça sua beleza natural. Design de sobrancelhas, Brow Lamination, Lash Lifting e mais, com atendimento no espaço ou a domicílio.">
+<meta property="og:image" content="https://site-gabriela-kohl.vercel.app/assets/img/hero-photo.webp">
+<meta property="og:url" content="https://site-gabriela-kohl.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -40,20 +47,70 @@
     </div>
   </section>
 
-  <!-- TRUST BADGES -->
-  <section data-reveal aria-label="Confiança">
-    <div class="trust-inner">
-      <div class="trust-card">
-        <div class="big">863</div>
-        <div class="sub">seguidoras no Instagram</div>
-      </div>
-      <div class="trust-card">
-        <div class="title">Atendimento a domicílio</div>
-        <div class="sub">disponível sob consulta</div>
-      </div>
-      <div class="trust-card">
-        <div class="title">Farroupilha &amp; Caxias do Sul</div>
-        <div class="sub">região de atendimento</div>
+  <!-- SELOS DE CONFIANÇA (esteira infinita) -->
+  <section data-reveal aria-label="Selos de confiança">
+    <div class="marquee">
+      <div class="marquee-track">
+        <!-- Grupo de selos. É duplicado abaixo (aria-hidden) para o loop
+             ser contínuo e a emenda fim->início ficar imperceptível. -->
+        <ul class="seal-group">
+          <li class="seal">
+            <span class="seal-num">863</span>
+            <span class="seal-body">
+              <span class="seal-title">seguidoras</span>
+              <span class="seal-sub">no Instagram</span>
+            </span>
+          </li>
+          <li class="seal">
+            <span class="seal-body">
+              <span class="seal-title">Atendimento a domicílio</span>
+              <span class="seal-sub">disponível sob consulta</span>
+            </span>
+          </li>
+          <li class="seal">
+            <span class="seal-body">
+              <span class="seal-title">Farroupilha &amp; Caxias do Sul</span>
+              <span class="seal-sub">região de atendimento</span>
+            </span>
+          </li>
+          <!-- Badge de nota do Google (prova social).
+               EDITE os valores abaixo quando tiver os números reais: -->
+          <li class="seal seal-google">
+            <span class="seal-star" aria-hidden="true">★</span>
+            <span class="seal-body">
+              <span class="seal-title"><span class="g-rating">5,0</span> · <span class="g-count">00</span> avaliações</span>
+              <span class="seal-sub">no Google</span>
+            </span>
+          </li>
+        </ul>
+        <ul class="seal-group" aria-hidden="true">
+          <li class="seal">
+            <span class="seal-num">863</span>
+            <span class="seal-body">
+              <span class="seal-title">seguidoras</span>
+              <span class="seal-sub">no Instagram</span>
+            </span>
+          </li>
+          <li class="seal">
+            <span class="seal-body">
+              <span class="seal-title">Atendimento a domicílio</span>
+              <span class="seal-sub">disponível sob consulta</span>
+            </span>
+          </li>
+          <li class="seal">
+            <span class="seal-body">
+              <span class="seal-title">Farroupilha &amp; Caxias do Sul</span>
+              <span class="seal-sub">região de atendimento</span>
+            </span>
+          </li>
+          <li class="seal seal-google">
+            <span class="seal-star" aria-hidden="true">★</span>
+            <span class="seal-body">
+              <span class="seal-title"><span class="g-rating">5,0</span> · <span class="g-count">00</span> avaliações</span>
+              <span class="seal-sub">no Google</span>
+            </span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
@@ -134,6 +191,33 @@
     </div>
   </section>
 
+  <!-- COMO FUNCIONA -->
+  <section data-reveal aria-label="Como funciona">
+    <div class="steps-inner">
+      <div class="section-head">
+        <div class="section-eyebrow">Simples assim</div>
+        <h2 class="section-title">Como funciona</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3 class="step-title">Chama no WhatsApp</h3>
+          <p class="step-text">Conta o que você precisa, do jeitinho que for mais fácil pra você. Sem formulário, sem enrolação.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3 class="step-title">Agenda seu horário</h3>
+          <p class="step-text">Encaixamos no seu dia, com atendimento no espaço ou a domicílio, onde você se sentir mais à vontade.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3 class="step-title">Relaxa e aproveita</h3>
+          <p class="step-text">Cuido de tudo com carinho e sem pressa. Você só se preocupa em sair daqui se sentindo linda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- DEPOIMENTOS -->
   <section data-reveal aria-label="Depoimentos" class="testimonials-section">
     <div class="testimonials-inner">
@@ -158,6 +242,63 @@
           <div class="testimonial-name">Camila S., Farroupilha</div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section data-reveal aria-label="Perguntas frequentes">
+    <div class="faq-inner">
+      <div class="section-head">
+        <div class="section-eyebrow">Ainda com dúvida?</div>
+        <h2 class="section-title">Perguntas frequentes</h2>
+      </div>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>O atendimento a domicílio tem custo adicional?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer">
+            <p>Depende da região e da distância até você. Me chama no WhatsApp com seu bairro que eu te passo certinho, sem surpresa.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Quanto tempo dura o resultado do Brow Lamination / Lash Lifting?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer">
+            <p>Em média de 4 a 6 semanas, variando de pessoa pra pessoa e com os cuidados em casa. Eu te explico tudo no dia pra durar o máximo.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Vocês atendem em Farroupilha e Caxias do Sul?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Atendo no espaço e também a domicílio nas duas cidades. É só combinar o melhor horário pra você.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Preciso de algum preparo antes da sessão de depilação a laser ou peeling?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim, alguns cuidadinhos simples antes (como evitar sol e não depilar com cera). Quando você agenda, eu te mando todas as orientações.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Posso agendar pelo link da bio ou só pelo WhatsApp?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer">
+            <p>Pode dos dois jeitos! O link da bio te leva direto pro meu WhatsApp, então é sempre por lá que a gente combina tudo.</p>
+          </div>
+        </li>
+      </ul>
     </div>
   </section>
 

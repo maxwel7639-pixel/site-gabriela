@@ -51,8 +51,35 @@
     });
   }
 
+  // ===== FAQ accordion =====
+  // Clique no título expande/colapsa a resposta. Um item aberto por vez.
+  function setupFaq() {
+    var questions = Array.prototype.slice.call(document.querySelectorAll('.faq-question'));
+    if (!questions.length) return;
+
+    function close(btn) {
+      btn.setAttribute('aria-expanded', 'false');
+      var answer = btn.nextElementSibling;
+      if (answer) answer.style.maxHeight = null;
+    }
+
+    questions.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var isOpen = btn.getAttribute('aria-expanded') === 'true';
+        // Fecha todos antes de abrir o clicado (comportamento acordeão)
+        questions.forEach(close);
+        if (!isOpen) {
+          btn.setAttribute('aria-expanded', 'true');
+          var answer = btn.nextElementSibling;
+          if (answer) answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     setupReveal();
     setupTilt();
+    setupFaq();
   });
 })();
